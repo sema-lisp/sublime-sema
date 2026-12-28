@@ -31,6 +31,12 @@
 ;                      ^^ constant.language.boolean.sema
 ;                         ^^^ constant.language.nil.sema
 
+(agent/max-tokens bot)
+;^^^^^^^^^^^^^^^^ support.function.sema
+
+(llm/model-info "claude-sonnet-4-6")
+;^^^^^^^^^^^^^^ support.function.sema
+
 (regex/match? #"\d+" "abc123")
 ;^^^^^^^^^^^^ support.function.sema
 ;             ^^^^^^ string.regexp.sema
